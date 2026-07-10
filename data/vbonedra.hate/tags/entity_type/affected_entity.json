@@ -1,0 +1,19 @@
+{
+  "values": [
+    "player",
+    "#vbonedra.hate:entity/zombie",
+    "#vbonedra.hate:entity/skeleton",
+    "#vbonedra.hate:entity/creeper",
+    "#vbonedra.hate:entity/spider",
+
+    "minecraft:enderman",
+    "minecraft:blaze",
+    
+    "#vbonedra.hate:animal/tiny",
+    "#vbonedra.hate:animal/medium",
+    "#vbonedra.hate:animal/large",
+
+    "minecraft:arrow",
+    "minecraft:small_fireball"
+  ]
+}

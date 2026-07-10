@@ -1,0 +1,2 @@
+execute if predicate {condition:random_chance,chance:0.5} run return run fill ~-1 ~ ~-1 ~1 ~ ~1 air replace #vbonedra.hate:torch destroy
+return run fill ~-1 ~ ~-1 ~1 ~ ~1 air replace #vbonedra.hate:torch strict
