@@ -14,7 +14,7 @@ scoreboard players operation leap-y vbonedra.temp -= self-y vbonedra.temp
 scoreboard players operation leap-z vbonedra.temp -= self-z vbonedra.temp
 # cap y motion
 execute if score leap-y vbonedra.temp matches ..2100 run scoreboard players set leap-y vbonedra.temp 2100
-scoreboard players add leap-y vbonedra.temp 500
+# scoreboard players add leap-y vbonedra.temp 500
 
 ## prepare data for leap
 # save initial motion to generate data structure

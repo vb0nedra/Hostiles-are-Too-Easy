@@ -1,0 +1,1 @@
+execute if score world_progression vbonedra.const < hardmode vbonedra.const run scoreboard players operation world_progression vbonedra.const = hardmode vbonedra.const

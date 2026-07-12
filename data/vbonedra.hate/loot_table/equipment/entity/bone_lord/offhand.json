@@ -1,0 +1,14 @@
+{
+  "type": "equipment",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "loot_table",
+          "value": "vbonedra.hate:equipment/ranged_weapon/bow_unenchanted"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "type": "equipment",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:group",
+          "children": [
+            {
+              "type": "item",
+              "name": "iron_chestplate",
+              "weight": 3
+            },
+            {
+              "type": "item",
+              "name": "chainmail_chestplate",
+              "weight": 1
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "function": "enchant_with_levels",
+          "conditions": [
+            {
+              "condition": "random_chance",
+              "chance": 0.1
+            }
+          ],
+          "levels": {
+            "min": 1,
+            "max": 15
+          }
+        }
+      ]
+    }
+  ]
+}

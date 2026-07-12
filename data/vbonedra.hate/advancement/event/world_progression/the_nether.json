@@ -1,0 +1,13 @@
+{
+    "criteria": {
+        "qwe": {
+            "trigger": "changed_dimension",
+            "conditions": {
+                "to": "minecraft:the_nether"
+            }
+        }
+    },
+    "rewards": {
+        "function": "vbonedra.hate:world_progression/the_nether"
+    }
+}

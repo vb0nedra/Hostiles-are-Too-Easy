@@ -1,0 +1,25 @@
+{
+  "type": "equipment",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "item",
+              "name": "stick",
+              "weight": 3
+            },
+            {
+              "type": "item",
+              "name": "bone",
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

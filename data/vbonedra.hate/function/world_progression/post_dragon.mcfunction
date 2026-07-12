@@ -1,0 +1,1 @@
+execute if score world_progression vbonedra.const < post_dragon vbonedra.const run scoreboard players operation world_progression vbonedra.const = post_dragon vbonedra.const

@@ -1,0 +1,30 @@
+{
+  "type": "equipment",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "item",
+              "name": "pumpkin",
+              "weight": 1
+            },
+            {
+              "type": "item",
+              "name": "jack_o_lantern",
+              "weight": 3
+            },
+            {
+              "type": "item",
+              "name": "carved_pumpkin",
+              "weight": 12
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
