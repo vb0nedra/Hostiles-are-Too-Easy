@@ -1,0 +1,40 @@
+{
+  "type": "equipment",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "item",
+              "name": "bow",
+              "weight": 3
+            },
+            {
+              "type": "loot_table",
+              "value": "vbonedra.hate:equipment/melee_weapon/sword_or_axe",
+              "weight": 1
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "function": "enchant_with_levels",
+          "conditions": [
+            {
+              "condition": "random_chance",
+              "chance": 0.1
+            }
+          ],
+          "levels": {
+            "min": 1,
+            "max": 15
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "type": "minecraft:equipment",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:group",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:torch",
+              "weight": 8
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:copper_torch",
+              "weight": 8
+            },
+            {
+              "type": "minecraft:group",
+              "children": [
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:lantern",
+                  "weight": 1
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:copper_lantern",
+                  "weight": 1
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:exposed_copper_lantern",
+                  "weight": 2
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:weathered_copper_lantern",
+                  "weight": 3
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:oxidized_copper_lantern",
+                  "weight": 4
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
